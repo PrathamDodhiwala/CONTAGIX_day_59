@@ -1,0 +1,45 @@
+scenario_id,scenario,mean_external_asset_loss,mean_market_haircut,mean_withdrawal
+S00,Base,0,0,0
+S01,Largest commercial bank failure,0.011875,0,0.18
+S02,Major investment bank failure,0.011875,0,0.2
+S03,Commercial bank distress,0.0615,0.025,0.15
+S04,Investment bank distress,0.0615,0.025,0.15
+S05,Insurance distress,0.0615,0.025,0.15
+S06,Asset manager distress,0.0615,0.025,0.15
+S07,Hedge fund distress,0.0615,0.025,0.15
+S08,Pension fund distress,0.0615,0.025,0.15
+S09,NBFC distress,0.0615,0.025,0.15
+S10,Corporate borrower distress,0.0615,0.025,0.15
+S11,Sovereign issuer distress,0.0615,0.025,0.15
+S12,Infrastructure financier distress,0.0615,0.025,0.15
+S13,Synthetic sovereign bonds shock,0.025,0.056875,0.18
+S14,Corporate credit shock,0.025,0.056875,0.18
+S15,Equities shock,0.025,0.056875,0.18
+S16,Infrastructure debt shock,0.025,0.056875,0.18
+S17,Mortgage securities shock,0.025,0.056875,0.18
+S18,Commodities shock,0.025,0.056875,0.18
+S19,Investment grade bonds shock,0.025,0.056875,0.18
+S20,Emerging-market bonds shock,0.025,0.056875,0.18
+S21,Wholesale freeze 10%,0,0,0.1
+S22,Wholesale freeze 25%,0,0,0.25
+S23,Wholesale freeze 50%,0,0,0.5
+S24,Wholesale freeze 75%,0,0,0.75
+S25,Wholesale freeze 100%,0,0,1
+S26,Broad asset crash 5%,0,0.05,0.2
+S27,Broad asset crash 10%,0,0.1,0.2
+S28,Broad asset crash 20%,0,0.2,0.2
+S29,Broad asset crash 30%,0,0.3,0.2
+S30,Macro credit shock 5%,0.05,0.04,0.12
+S31,Macro credit shock 10%,0.1,0.04,0.12
+S32,Macro credit shock 20%,0.2,0.04,0.12
+S33,Macro credit shock 35%,0.35,0.04,0.12
+S34,Rate shock 200bp proxy,0.03,0.0975,0.15
+S35,Rate shock 400bp proxy,0.06,0.17,0.2
+S36,Corporate default cluster,0.104,0.08,0.3
+S37,Sovereign-bank linkage,0.115,0.155,0.3
+S38,Derivative counterparty default,0.01125,0.1,0.22
+S39,Infrastructure project cluster,0.07,0.11,0.25
+S40,Insurance claims event,0.065,0.06,0.2
+S41,Funding and market crisis,0.12,0.22,0.8
+S42,Combined severe crisis,0.25,0.35,0.9
+S43,Extreme systemic crisis,0.45,0.5,1

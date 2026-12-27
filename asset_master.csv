@@ -1,0 +1,9 @@
+asset_id,asset_class,market_depth_scu_bn,impact_coefficient,initial_price
+AST01,Synthetic sovereign bonds,2500,0.35,1
+AST02,Corporate credit,1650,0.45,1
+AST03,Equities,1200,0.5,1
+AST04,Infrastructure debt,900,0.6,1
+AST05,Mortgage securities,1400,0.45,1
+AST06,Commodities,850,0.55,1
+AST07,Investment grade bonds,2200,0.35,1
+AST08,Emerging-market bonds,950,0.6,1
